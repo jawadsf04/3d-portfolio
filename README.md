@@ -2,6 +2,12 @@
 
 Personal portfolio of Mohammad Jawad Sfeir, junior full-stack developer in Beirut, Lebanon.
 
+**[Open the live site](https://jawadsf04.github.io/3d-portfolio/)**
+
+![The 3D city on the home page](docs/screenshots/city.png)
+
+![The projects section with animated scenes](docs/screenshots/projects.png)
+
 - A 3D seafront city that builds itself as you scroll
 - Eight projects, each with its own animated 3D scene
 - Dark and light modes
