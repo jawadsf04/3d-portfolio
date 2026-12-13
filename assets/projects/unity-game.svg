@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e0b4b"/><stop offset=".55" stop-color="#6d28d9"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <pattern id="brick" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#7c2d12"/><rect width="40" height="8" fill="#22c55e"/><rect y="8" width="40" height="4" fill="#15803d"/>
+      <rect x="2" y="16" width="16" height="10" fill="#9a3412"/><rect x="22" y="16" width="16" height="10" fill="#9a3412"/><rect x="12" y="28" width="16" height="10" fill="#9a3412"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <!-- pixel moon & stars -->
+  <g fill="#fde68a"><rect x="640" y="50" width="60" height="60"/><rect x="630" y="60" width="80" height="40"/></g>
+  <rect x="650" y="64" width="12" height="12" fill="#fbbf24"/><rect x="676" y="84" width="10" height="10" fill="#fbbf24"/>
+  <g fill="#fff"><rect x="80" y="60" width="6" height="6"/><rect x="200" y="30" width="4" height="4"/><rect x="330" y="80" width="6" height="6"/><rect x="480" y="40" width="4" height="4"/><rect x="560" y="120" width="6" height="6"/><rect x="740" y="160" width="4" height="4"/></g>
+  <!-- distant hills pixel -->
+  <path d="M0 340 H60 V320 H120 V300 H200 V320 H260 V290 H340 V310 H420 V280 H500 V300 H580 V270 H660 V300 H740 V320 H800 V420 H0Z" fill="#3b0764" opacity=".75"/>
+  <!-- ground -->
+  <rect x="0" y="420" width="800" height="80" fill="url(#brick)"/>
+  <!-- floating platforms -->
+  <rect x="120" y="300" width="160" height="40" fill="url(#brick)"/>
+  <rect x="380" y="220" width="120" height="40" fill="url(#brick)"/>
+  <rect x="560" y="320" width="160" height="40" fill="url(#brick)"/>
+  <!-- spikes -->
+  <g fill="#e2e8f0"><path d="M300 420 L312 396 L324 420Z"/><path d="M324 420 L336 396 L348 420Z"/><path d="M348 420 L360 396 L372 420Z"/></g>
+  <!-- coins -->
+  <g fill="#facc15"><rect x="170" y="250" width="16" height="22"/><rect x="214" y="250" width="16" height="22"/><rect x="420" y="170" width="16" height="22"/><rect x="460" y="170" width="16" height="22"/></g>
+  <g fill="#fef9c3"><rect x="174" y="254" width="4" height="10"/><rect x="218" y="254" width="4" height="10"/><rect x="424" y="174" width="4" height="10"/><rect x="464" y="174" width="4" height="10"/></g>
+  <!-- checkpoint flag -->
+  <rect x="680" y="230" width="8" height="90" fill="#e2e8f0"/>
+  <path d="M688 232 H736 L724 248 L736 264 H688Z" fill="#22d3ee"/>
+  <!-- hero character -->
+  <g transform="translate(400 120)">
+    <rect x="8" y="0" width="32" height="8" fill="#ef4444"/><rect x="0" y="8" width="48" height="8" fill="#ef4444"/>
+    <rect x="4" y="16" width="40" height="24" fill="#fcd9b6"/>
+    <rect x="12" y="22" width="6" height="8" fill="#111"/><rect x="30" y="22" width="6" height="8" fill="#111"/>
+    <rect x="8" y="40" width="32" height="24" fill="#2563eb"/>
+    <rect x="-6" y="40" width="14" height="10" fill="#fcd9b6"/><rect x="40" y="34" width="14" height="10" fill="#fcd9b6"/>
+    <rect x="8" y="64" width="12" height="14" fill="#1e293b"/><rect x="28" y="64" width="12" height="10" fill="#1e293b"/>
+  </g>
+  <!-- jump arc -->
+  <g fill="#fff" opacity=".6"><rect x="210" y="250" width="0" height="0"/><rect x="290" y="230" width="6" height="6"/><rect x="320" y="190" width="6" height="6"/><rect x="350" y="160" width="6" height="6"/><rect x="380" y="145" width="6" height="6"/></g>
+  <!-- HUD -->
+  <g font-family="Consolas, 'Courier New', monospace" font-weight="700">
+    <rect x="20" y="20" width="200" height="44" fill="#000" fill-opacity=".45"/>
+    <text x="34" y="49" font-size="20" fill="#facc15">● x 24</text>
+    <g fill="#ef4444"><rect x="140" y="32" width="16" height="16"/><rect x="162" y="32" width="16" height="16"/><rect x="184" y="32" width="16" height="16" fill="#7f1d1d"/></g>
+    <text x="400" y="480" text-anchor="middle" font-size="22" fill="#fff" letter-spacing="4">PRESS START</text>
+  </g>
+</svg>

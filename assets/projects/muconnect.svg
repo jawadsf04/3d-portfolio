@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b24"/><stop offset=".6" stop-color="#151a5c"/><stop offset="1" stop-color="#3a1a78"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".45" r=".45"><stop offset="0" stop-color="#6d7cff" stop-opacity=".55"/><stop offset="1" stop-color="#6d7cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fa2ff"/><stop offset="1" stop-color="#5b3df5"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#halo)"/>
+  <!-- network -->
+  <g stroke="#8fa2ff" stroke-opacity=".35" stroke-width="2">
+    <line x1="400" y1="220" x2="140" y2="110"/><line x1="400" y1="220" x2="120" y2="330"/><line x1="400" y1="220" x2="660" y2="100"/>
+    <line x1="400" y1="220" x2="690" y2="340"/><line x1="400" y1="220" x2="400" y2="440"/><line x1="140" y1="110" x2="120" y2="330"/>
+    <line x1="660" y1="100" x2="690" y2="340"/><line x1="120" y1="330" x2="400" y2="440"/><line x1="690" y1="340" x2="400" y2="440"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="140" cy="110" r="26" fill="#22d3ee"/><circle cx="120" cy="330" r="22" fill="#f472b6"/>
+    <circle cx="660" cy="100" r="24" fill="#a3e635"/><circle cx="690" cy="340" r="26" fill="#fbbf24"/><circle cx="400" cy="440" r="20" fill="#c084fc"/>
+  </g>
+  <g fill="#070b24" font-family="Segoe UI, Arial" font-weight="800" font-size="16" text-anchor="middle">
+    <text x="140" y="116">A</text><text x="120" y="336">S</text><text x="660" y="106">K</text><text x="690" y="346">R</text><text x="400" y="446">M</text>
+  </g>
+  <!-- graduation cap -->
+  <g transform="translate(400 210)" filter="url(#glow)">
+    <circle r="92" fill="#0d1240" stroke="#8fa2ff" stroke-width="3"/>
+    <path d="M-70 -8 L0 -40 L70 -8 L0 24 Z" fill="url(#cap)"/>
+    <path d="M-40 6 V40 C-40 58 40 58 40 40 V6 L0 24 Z" fill="#4c37d6"/>
+    <path d="M70 -8 V40" stroke="#fbbf24" stroke-width="4"/>
+    <circle cx="70" cy="46" r="7" fill="#fbbf24"/>
+  </g>
+  <!-- chat bubbles -->
+  <g font-family="Segoe UI, Arial" font-size="15">
+    <g transform="translate(470 55)">
+      <rect width="170" height="52" rx="18" fill="#5b3df5"/>
+      <path d="M24 52 L14 70 L42 52Z" fill="#5b3df5"/>
+      <text x="18" y="32" fill="#fff" font-weight="600">Quiz at 10am? 📚</text>
+    </g>
+    <g transform="translate(180 175)">
+      <rect width="150" height="48" rx="18" fill="#ffffff" fill-opacity=".14" stroke="#8fa2ff" stroke-opacity=".6"/>
+      <text x="16" y="30" fill="#dfe4ff" font-weight="600">On my way! 🚀</text>
+    </g>
+    <g transform="translate(520 260)">
+      <rect width="170" height="48" rx="18" fill="#22d3ee" fill-opacity=".9"/>
+      <text x="16" y="30" fill="#04202a" font-weight="700">Event: Hackathon</text>
+    </g>
+    <g transform="translate(220 270)">
+      <rect width="72" height="36" rx="18" fill="#ffffff" fill-opacity=".14"/>
+      <circle cx="22" cy="18" r="5" fill="#dfe4ff"/><circle cx="36" cy="18" r="5" fill="#dfe4ff" opacity=".7"/><circle cx="50" cy="18" r="5" fill="#dfe4ff" opacity=".4"/>
+    </g>
+  </g>
+  <text x="40" y="470" font-family="Segoe UI Black, Arial Black, Arial" font-size="38" font-weight="900" fill="#fff">Mu<tspan fill="#8fa2ff">Connect</tspan></text>
+  <circle cx="300" cy="458" r="6" fill="#22c55e" filter="url(#glow)"/>
+  <text x="314" y="464" font-family="Segoe UI, Arial" font-size="15" fill="#a5b4fc">live</text>
+</svg>

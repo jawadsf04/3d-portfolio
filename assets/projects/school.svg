@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03201c"/><stop offset="1" stop-color="#07453b"/></linearGradient>
+    <radialGradient id="g" cx=".3" cy=".3" r=".6"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".35"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".45"/></filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#5eead4" fill-opacity=".15"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/><rect width="800" height="500" fill="url(#dots)"/><rect width="800" height="500" fill="url(#g)"/>
+  <!-- school building -->
+  <g transform="translate(70 120)">
+    <path d="M0 110 L120 40 L240 110Z" fill="#14b8a6"/>
+    <rect x="15" y="110" width="210" height="160" fill="#0f766e"/>
+    <rect x="95" y="190" width="50" height="80" rx="25" fill="#042f2a"/>
+    <g fill="#99f6e4"><rect x="35" y="130" width="34" height="34" rx="4"/><rect x="171" y="130" width="34" height="34" rx="4"/><rect x="35" y="200" width="34" height="34" rx="4"/><rect x="171" y="200" width="34" height="34" rx="4"/></g>
+    <circle cx="120" cy="85" r="18" fill="#ecfeff"/><path d="M120 85 V74 M120 85 H129" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M120 40 V0" stroke="#ccfbf1" stroke-width="3"/><path d="M120 2 L150 12 L120 22Z" fill="#f43f5e"/>
+  </g>
+  <!-- desktop window (WinForms vibe) -->
+  <g transform="translate(330 70)" filter="url(#sh)">
+    <rect width="420" height="320" rx="10" fill="#f0fdfa"/>
+    <rect width="420" height="36" rx="10" fill="#0f766e"/><rect y="26" width="420" height="10" fill="#0f766e"/>
+    <text x="16" y="24" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#ccfbf1">School Manager — Students</text>
+    <g fill="#ccfbf1"><rect x="340" y="13" width="14" height="10" rx="2"/><rect x="362" y="13" width="14" height="10" rx="2"/><rect x="384" y="13" width="14" height="10" rx="2" fill="#f87171"/></g>
+    <!-- toolbar -->
+    <g font-family="Segoe UI, Arial" font-size="12" font-weight="700">
+      <rect x="16" y="50" width="70" height="26" rx="5" fill="#14b8a6"/><text x="51" y="68" text-anchor="middle" fill="#fff">+ Add</text>
+      <rect x="94" y="50" width="70" height="26" rx="5" fill="#0ea5e9"/><text x="129" y="68" text-anchor="middle" fill="#fff">Edit</text>
+      <rect x="172" y="50" width="70" height="26" rx="5" fill="#f43f5e"/><text x="207" y="68" text-anchor="middle" fill="#fff">Delete</text>
+      <rect x="260" y="50" width="144" height="26" rx="5" fill="#fff" stroke="#99f6e4"/><text x="272" y="68" fill="#94a3b8" font-weight="400">🔍 Search…</text>
+    </g>
+    <!-- grid -->
+    <g font-family="Consolas, monospace" font-size="12">
+      <rect x="16" y="88" width="388" height="28" fill="#134e4a"/>
+      <g fill="#ccfbf1" font-weight="700"><text x="26" y="107">ID</text><text x="70" y="107">Name</text><text x="200" y="107">Grade</text><text x="270" y="107">Class</text><text x="340" y="107">Status</text></g>
+      <g fill="#0f172a">
+        <rect x="16" y="116" width="388" height="28" fill="#fff"/><text x="26" y="135">101</text><text x="70" y="135">Ali Hassan</text><text x="200" y="135">A</text><text x="270" y="135">10-B</text>
+        <rect x="16" y="144" width="388" height="28" fill="#ccfbf1"/><text x="26" y="163">102</text><text x="70" y="163">Sara Khalil</text><text x="200" y="163">A+</text><text x="270" y="163">11-A</text>
+        <rect x="16" y="172" width="388" height="28" fill="#fff"/><text x="26" y="191">103</text><text x="70" y="191">Omar Nasser</text><text x="200" y="191">B+</text><text x="270" y="191">9-C</text>
+        <rect x="16" y="200" width="388" height="28" fill="#ccfbf1"/><text x="26" y="219">104</text><text x="70" y="219">Lina Haddad</text><text x="200" y="219">A</text><text x="270" y="219">12-A</text>
+        <rect x="16" y="228" width="388" height="28" fill="#fff"/><text x="26" y="247">105</text><text x="70" y="247">Karim Saad</text><text x="200" y="247">B</text><text x="270" y="247">10-A</text>
+      </g>
+      <g><rect x="338" y="122" width="54" height="16" rx="8" fill="#22c55e"/><rect x="338" y="150" width="54" height="16" rx="8" fill="#22c55e"/><rect x="338" y="178" width="54" height="16" rx="8" fill="#f59e0b"/><rect x="338" y="206" width="54" height="16" rx="8" fill="#22c55e"/><rect x="338" y="234" width="54" height="16" rx="8" fill="#22c55e"/></g>
+    </g>
+    <rect x="16" y="268" width="388" height="38" rx="6" fill="#e6fffb" stroke="#99f6e4"/>
+    <g font-family="Segoe UI, Arial" font-size="12" fill="#0f766e" font-weight="700"><text x="28" y="292">▣ SQL Server · Connected</text><text x="300" y="292">5 of 1,240 rows</text></g>
+  </g>
+  <!-- db cylinder -->
+  <g transform="translate(250 380)">
+    <ellipse cx="0" cy="0" rx="46" ry="14" fill="#5eead4"/>
+    <path d="M-46 0 V60 C-46 78 46 78 46 60 V0" fill="#14b8a6"/>
+    <path d="M-46 22 C-46 40 46 40 46 22 M-46 44 C-46 62 46 62 46 44" fill="none" stroke="#042f2a" stroke-opacity=".4" stroke-width="3"/>
+  </g>
+  <text x="40" y="470" font-family="Segoe UI Black, Arial Black, Arial" font-size="20" font-weight="900" fill="#5eead4" letter-spacing="3">VB.NET × SQL SERVER</text>
+</svg>

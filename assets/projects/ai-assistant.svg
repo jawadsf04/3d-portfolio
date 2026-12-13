@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".45" r=".8"><stop offset="0" stop-color="#1b0f3d"/><stop offset="1" stop-color="#03030c"/></radialGradient>
+    <radialGradient id="orb" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".25" stop-color="#67e8f9"/><stop offset=".6" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b0764"/></radialGradient>
+    <radialGradient id="aura" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a78bfa" stop-opacity=".7"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <!-- stars -->
+  <g fill="#fff"><circle cx="60" cy="50" r="1.5"/><circle cx="150" cy="120" r="1"/><circle cx="720" cy="80" r="1.6"/><circle cx="650" cy="420" r="1.2"/><circle cx="90" cy="400" r="1.4"/><circle cx="740" cy="300" r="1"/><circle cx="300" cy="40" r="1.2"/><circle cx="520" cy="30" r="1"/><circle cx="40" cy="250" r="1"/></g>
+  <circle cx="400" cy="230" r="210" fill="url(#aura)"/>
+  <!-- orbits -->
+  <g fill="none" stroke-width="2">
+    <ellipse cx="400" cy="230" rx="230" ry="70" stroke="#67e8f9" stroke-opacity=".5" transform="rotate(-18 400 230)"/>
+    <ellipse cx="400" cy="230" rx="210" ry="60" stroke="#c084fc" stroke-opacity=".5" transform="rotate(22 400 230)"/>
+  </g>
+  <circle cx="190" cy="290" r="8" fill="#67e8f9" filter="url(#glow)"/>
+  <circle cx="610" cy="300" r="7" fill="#f0abfc" filter="url(#glow)"/>
+  <circle cx="400" cy="230" r="105" fill="url(#orb)" filter="url(#glow)"/>
+  <!-- face -->
+  <g fill="#0b0420" opacity=".85"><rect x="360" y="205" width="16" height="34" rx="8"/><rect x="424" y="205" width="16" height="34" rx="8"/></g>
+  <path d="M372 262 Q400 282 428 262" fill="none" stroke="#0b0420" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+  <!-- prompt bubbles -->
+  <g font-family="Segoe UI, Arial" font-size="15">
+    <g transform="translate(40 70)">
+      <rect width="230" height="56" rx="18" fill="#ffffff" fill-opacity=".1" stroke="#67e8f9" stroke-opacity=".5"/>
+      <text x="18" y="34" fill="#e0f2fe">“How do I deploy my app?”</text>
+    </g>
+    <g transform="translate(530 120)">
+      <rect width="230" height="80" rx="18" fill="#7c3aed" fill-opacity=".85"/>
+      <text x="18" y="32" fill="#fff" font-weight="700">✦ Here's a 3-step plan…</text>
+      <rect x="18" y="46" width="150" height="7" rx="3.5" fill="#fff" opacity=".5"/><rect x="18" y="60" width="110" height="7" rx="3.5" fill="#fff" opacity=".35"/>
+    </g>
+  </g>
+  <!-- input bar -->
+  <g transform="translate(160 400)">
+    <rect width="480" height="56" rx="28" fill="#ffffff" fill-opacity=".07" stroke="#a78bfa" stroke-opacity=".6"/>
+    <text x="28" y="35" font-family="Consolas, monospace" font-size="16" fill="#c4b5fd">&gt; ask anything_</text>
+    <circle cx="450" cy="28" r="20" fill="url(#orb)"/>
+    <path d="M443 28 H458 M452 21 L459 28 L452 35" stroke="#0b0420" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

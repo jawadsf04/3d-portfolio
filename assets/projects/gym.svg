@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12030a"/><stop offset=".6" stop-color="#3b0618"/><stop offset="1" stop-color="#7f1034"/></linearGradient>
+    <radialGradient id="g" cx=".5" cy=".45" r=".5"><stop offset="0" stop-color="#ff2d6f" stop-opacity=".5"/><stop offset="1" stop-color="#ff2d6f" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2e8f0"/><stop offset=".5" stop-color="#64748b"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d88"/><stop offset="1" stop-color="#9d0b3a"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/><rect width="800" height="500" fill="url(#g)"/>
+  <!-- heartbeat -->
+  <path d="M0 300 H190 L215 250 L240 350 L270 170 L300 400 L330 300 H800" fill="none" stroke="#ff2d6f" stroke-width="5" stroke-linejoin="round" filter="url(#glow)" opacity=".85"/>
+  <!-- dumbbell -->
+  <g transform="translate(400 210) rotate(-14)">
+    <ellipse cx="0" cy="110" rx="220" ry="16" fill="#000" opacity=".35"/>
+    <rect x="-150" y="-10" width="300" height="20" rx="10" fill="url(#metal)"/>
+    <g fill="url(#plate)" stroke="#ff8fb3" stroke-opacity=".5" stroke-width="2">
+      <rect x="-170" y="-80" width="34" height="160" rx="10"/><rect x="-210" y="-60" width="34" height="120" rx="10"/>
+      <rect x="136" y="-80" width="34" height="160" rx="10"/><rect x="176" y="-60" width="34" height="120" rx="10"/>
+    </g>
+    <rect x="-226" y="-14" width="16" height="28" rx="5" fill="url(#metal)"/><rect x="210" y="-14" width="16" height="28" rx="5" fill="url(#metal)"/>
+  </g>
+  <!-- attendance calendar -->
+  <g transform="translate(560 40)">
+    <rect width="200" height="170" rx="16" fill="#1a0610" fill-opacity=".85" stroke="#ff4d88" stroke-opacity=".6"/>
+    <text x="18" y="32" font-family="Segoe UI, Arial" font-weight="800" font-size="15" fill="#fff">Attendance</text>
+    <text x="182" y="32" text-anchor="end" font-family="Segoe UI, Arial" font-weight="700" font-size="13" fill="#ff8fb3">92%</text>
+    <g transform="translate(18 48)">
+      <g fill="#ff2d6f"><rect x="0" y="0" width="20" height="20" rx="5"/><rect x="24" y="0" width="20" height="20" rx="5"/><rect x="72" y="0" width="20" height="20" rx="5"/><rect x="96" y="0" width="20" height="20" rx="5"/><rect x="120" y="0" width="20" height="20" rx="5"/>
+      <rect x="0" y="24" width="20" height="20" rx="5"/><rect x="48" y="24" width="20" height="20" rx="5"/><rect x="72" y="24" width="20" height="20" rx="5"/><rect x="144" y="24" width="20" height="20" rx="5"/>
+      <rect x="24" y="48" width="20" height="20" rx="5"/><rect x="48" y="48" width="20" height="20" rx="5"/><rect x="96" y="48" width="20" height="20" rx="5"/><rect x="120" y="48" width="20" height="20" rx="5"/><rect x="144" y="48" width="20" height="20" rx="5"/>
+      <rect x="0" y="72" width="20" height="20" rx="5"/><rect x="24" y="72" width="20" height="20" rx="5"/><rect x="48" y="72" width="20" height="20" rx="5"/><rect x="72" y="72" width="20" height="20" rx="5"/></g>
+      <g fill="#ffffff" fill-opacity=".1"><rect x="48" y="0" width="20" height="20" rx="5"/><rect x="144" y="0" width="20" height="20" rx="5"/><rect x="24" y="24" width="20" height="20" rx="5"/><rect x="96" y="24" width="20" height="20" rx="5"/><rect x="120" y="24" width="20" height="20" rx="5"/><rect x="0" y="48" width="20" height="20" rx="5"/><rect x="72" y="48" width="20" height="20" rx="5"/><rect x="96" y="72" width="20" height="20" rx="5"/><rect x="120" y="72" width="20" height="20" rx="5"/><rect x="144" y="72" width="20" height="20" rx="5"/></g>
+    </g>
+  </g>
+  <!-- member card -->
+  <g transform="translate(40 50)">
+    <rect width="220" height="96" rx="16" fill="#ffffff" fill-opacity=".08" stroke="#ff8fb3" stroke-opacity=".4"/>
+    <circle cx="46" cy="48" r="26" fill="url(#plate)"/>
+    <path d="M36 48 L44 56 L58 40" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="86" y="42" font-family="Segoe UI, Arial" font-weight="800" font-size="15" fill="#fff">Premium Member</text>
+    <text x="86" y="64" font-family="Segoe UI, Arial" font-size="12" fill="#ff8fb3">Coach: Rami · 3x/week</text>
+  </g>
+  <text x="40" y="470" font-family="Segoe UI Black, Arial Black, Arial" font-size="40" font-weight="900" fill="#fff" font-style="italic">IRON<tspan fill="#ff2d6f">PULSE</tspan></text>
+  <g transform="translate(600 420)" font-family="Segoe UI, Arial" font-weight="800">
+    <text x="0" y="0" font-size="40" fill="#fff">128</text><text x="80" y="0" font-size="14" fill="#ff8fb3">ACTIVE</text><text x="80" y="18" font-size="14" fill="#ff8fb3">MEMBERS</text>
+  </g>
+</svg>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Jawad Sfeir — Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Mohammad Jawad Sfeir, Junior Full-Stack Developer based in Beirut, Lebanon. Web apps, desktop software, AI tools and Unity 2D games." />
+  <meta name="theme-color" content="#12152a" />
+  <meta property="og:title" content="Mohammad Jawad Sfeir — Full-Stack Developer" />
+  <meta property="og:description" content="Web apps, desktop software, AI tools and Unity 2D games. Based in Beirut, Lebanon." />
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231d2140'/><path d='M22 78V44h16v34M42 78V22h18v56M64 78V36h14v42' fill='%23f6f0e6'/><circle cx='51' cy='34' r='5' fill='%23ee5a3c'/></svg>" />
+  <script>document.documentElement.classList.add("js"); try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}</script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Sfeir, back to top">sfeir<i></i></a>
+    <nav id="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+    </nav>
+    <div class="nav-right">
+    <button class="theme" id="theme" aria-label="Dark mode" aria-pressed="true">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3L7 7M17 17l1.7 1.7M18.7 5.3L17 7M7 17l-1.7 1.7" /></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4 8.3 8.3 0 1 0 20 14.2z" /></svg>
+    </button>
+    <a href="#contact" class="btn small">Contact me</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- THE CITY -->
+    <section class="city" id="home">
+      <div class="city-stage">
+        <canvas id="city" aria-hidden="true"></canvas>
+        <div class="pins" id="pins"></div>
+
+        <div class="plate plate-hero on" data-from="-1" data-to="0.2">
+          <h1>Mohammad Jawad Sfeir</h1>
+          <p class="role">Junior full-stack developer in Beirut. I build software <em>from the ground up.</em></p>
+          <div class="plate-foot">
+            <span class="status"><i></i>Available for work</span>
+            <span class="hint">Scroll to start building</span>
+          </div>
+        </div>
+
+        <div class="plate plate-side" data-from="0.27" data-to="0.55">
+          <h2>It starts with your requirements.</h2>
+          <p>I turn them into working features, floor by floor: database, backend logic, frontend pages, then testing and delivery.</p>
+        </div>
+
+        <div class="plate plate-wide" data-from="0.76" data-to="2">
+          <h2>Then the lights come on.</h2>
+          <div>
+            <p>Eight projects finished so far, from food delivery and school management to AI tools and Unity games.</p>
+            <div class="actions">
+              <a href="#projects" class="btn">See the projects</a>
+              <a href="assets/Mohammad_Jawad_Sfeir_CV.docx" class="link" download>Download my CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="wrap about" id="about">
+      <h2 class="big reveal">Computer science graduate. I take a feature from requirements to <em>tested and delivered.</em></h2>
+      <div class="about-cols">
+        <div class="reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42V20h14v22M20 42V8h16v34M36 42V26h8v16M4 42h42" /><path class="hot" d="M25 15h6M25 22h6M25 29h6" /></svg>
+          <h3>Web and desktop</h3>
+          <p>Hands-on experience in full-stack web development, desktop application development and database design, using React, Node.js, ASP.NET/C#, VB.NET, PHP/Laravel, and SQL and NoSQL databases.</p>
+        </div>
+        <div class="reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h32v24H8zM24 14V6M18 38v4M30 38v4" /><path class="hot" d="M17 23v5M31 23v5M20 33h8" /></svg>
+          <h3>AI tools and games</h3>
+          <p>I have built an AI assistant and an AI CV analyzer, and I make Unity 2D gameplay prototypes in C#. I am comfortable learning new tools.</p>
+        </div>
+        <div class="reveal">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v24H6zM18 42h12M24 34v8" /><path class="hot" d="M16 22l6 6 11-12" /></svg>
+          <h3>Support and teaching</h3>
+          <p>I support student projects, tutor programming, and handle basic IT support: Windows installation, software setup, laptop configuration and troubleshooting common computer issues.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="wrap" id="projects">
+      <div class="row-head">
+        <h2 class="reveal">Eight projects, each with its own <em>address.</em></h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects">
+          <button aria-pressed="true" data-filter="all">All</button>
+          <button aria-pressed="false" data-filter="web">Web</button>
+          <button aria-pressed="false" data-filter="desktop">Desktop</button>
+          <button aria-pressed="false" data-filter="ai">AI</button>
+          <button aria-pressed="false" data-filter="game">Game</button>
+        </div>
+      </div>
+      <div class="projects" id="projectsGrid"></div>
+    </section>
+
+    <!-- SKILLS: the building that assembles -->
+    <section class="stack" id="skills">
+      <div class="stack-stage">
+        <canvas id="stack" aria-hidden="true"></canvas>
+        <h2 class="stack-title">My full stack, <em>floor by floor.</em></h2>
+        <ol class="stack-steps" id="stackSteps">
+          <li><h3>The foundation</h3><dl><dt>Databases</dt><dd>SQL Server, MySQL, MongoDB, SQL</dd></dl></li>
+          <li><h3>The structure</h3><dl><dt>Backend</dt><dd>Node.js, ASP.NET, C#, PHP, Laravel</dd></dl></li>
+          <li><h3>The facade</h3><dl><dt>Frontend</dt><dd>HTML, CSS, JavaScript, Bootstrap, React.js</dd></dl></li>
+          <li><h3>The extension</h3><dl><dt>Desktop development</dt><dd>VB.NET, Windows Forms</dd><dt>Programming</dt><dd>C++, C#, VB.NET, Python, JavaScript, Dart</dd></dl></li>
+          <li><h3>The roof</h3><dl><dt>Tools and APIs</dt><dd>Git, Flutter, Stripe API</dd><dt>AI-assisted workflows</dt><dd>AI-assisted development, prompt engineering, LLM-based workflows</dd></dl></li>
+          <li><h3>The grounds</h3><dl><dt>Game development</dt><dd>Unity 2D, Animator, Physics2D, Tilemaps, sprite sheets</dd><dt>IT support</dt><dd>Windows installation and setup, software installation, laptop configuration, driver setup, basic hardware/software troubleshooting</dd></dl></li>
+        </ol>
+        <div class="stack-bar" id="stackBar">
+          <button>Databases</button><button>Backend</button><button>Frontend</button><button>Desktop</button><button>Tools and AI</button><button>Games and IT</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="wrap" id="experience">
+      <h2 class="reveal">Where I have been <em>working.</em></h2>
+      <div class="jobs">
+        <article class="job reveal">
+          <p class="when">Jan 2025 to present</p>
+          <div>
+            <h3>Freelance Web Developer / Capstone Project Support</h3>
+            <p class="org">Projefy, team of 3 developers</p>
+          </div>
+          <ul>
+            <li>Work with a small development team on websites and applications for university students and small businesses, translating requirements into working features.</li>
+            <li>Contribute to frontend pages, backend logic, database structures, dashboards, and payment-related functionality.</li>
+            <li>Use React, Node.js, ASP.NET/C#, VB.NET, PHP/Laravel, Python, MySQL, SQL Server, MongoDB, and Git according to project needs.</li>
+            <li>Investigate bugs, refine existing features, and support projects through implementation, testing, and delivery.</li>
+          </ul>
+        </article>
+        <article class="job reveal">
+          <p class="when">Online</p>
+          <div>
+            <h3>Private Programming Tutor</h3>
+            <p class="org">University students</p>
+          </div>
+          <ul>
+            <li>Explain programming, databases, object-oriented programming, algorithms, and exam topics to university students.</li>
+            <li>Help students with debugging, assignments, and capstone-project logic; review code in C++, C#, VB.NET, Python, JavaScript, SQL, and Unity/C#.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="wrap edu" id="education">
+      <div class="edu-card reveal">
+        <p class="when">2020 to 2024</p>
+        <h2>Bachelor's Degree in Computer Science</h2>
+        <p class="org">Al-Maaref University, Lebanon</p>
+        <p class="course"><b>Relevant coursework:</b> Web Development, Database Systems, Software Engineering, Object-Oriented Programming, Data Structures, Android Development.</p>
+      </div>
+      <div class="lang-card" id="langCard">
+        <h2>Languages</h2>
+        <div class="lang">
+          <p><b>Arabic</b><span>Native or bilingual</span></p>
+          <div class="bar"><i style="--w:100%"></i></div>
+        </div>
+        <div class="lang">
+          <p><b>English</b><span>Professional working</span></p>
+          <div class="bar"><i style="--w:85%"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUESTIONS -->
+    <section class="wrap faq">
+      <h2 class="reveal">Questions companies ask <em>before they call.</em></h2>
+      <div class="faq-list">
+        <details open><summary>What kind of work are you looking for?</summary><p>Full-time roles, freelance projects and collaborations. I am a junior full-stack developer, and I also build desktop applications.</p></details>
+        <details><summary>Have you worked in a team?</summary><p>Yes. Since January 2025 I have worked at Projefy in a team of three developers, on websites and applications for university students and small businesses.</p></details>
+        <details><summary>Which technologies do you use most?</summary><p>React and Node.js with MongoDB for web apps, VB.NET and C# with SQL Server for desktop and ASP.NET work, and PHP/Laravel when a project calls for it.</p></details>
+        <details><summary>Have you worked with payments?</summary><p>Yes. I worked on the Stripe payment integration for ZIKO, a food-delivery platform with a multi-vendor structure.</p></details>
+        <details><summary>Can you work in English?</summary><p>Yes, at a professional working level. Arabic is my native language.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT / FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="foot-top">
+      <h2>Have something to build?</h2>
+      <div class="actions">
+        <a class="btn" href="mailto:sfeirmhmd@gmail.com">Email me</a>
+      </div>
+    </div>
+    <div class="foot-cols">
+      <div><h3>Email</h3><a href="mailto:sfeirmhmd@gmail.com">sfeirmhmd@gmail.com</a></div>
+      <div><h3>Location</h3><p>Beirut, Lebanon</p></div>
+      <div><h3>CV</h3><a href="assets/Mohammad_Jawad_Sfeir_CV.docx" download>Download (Word)</a></div>
+    </div>
+    <div class="foot-scene">
+      <p class="foot-name" aria-hidden="true">sfeir<i></i></p>
+      <canvas id="skyline" aria-hidden="true"></canvas>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Mohammad Jawad Sfeir</p>
+  </footer>
+
+  <!-- PROJECT DIALOG -->
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg>
+    </button>
+    <div class="modal-view" id="modalView"><canvas id="modalCanvas"></canvas><img id="modalImg" alt="" hidden /><span>Drag to look around</span></div>
+    <div class="modal-body">
+      <p class="org" id="modalSub"></p>
+      <h2 id="modalTitle"></h2>
+      <ul id="modalPoints"></ul>
+      <p class="tags" id="modalTags"></p>
+    </div>
+  </dialog>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="js/kit.js"></script>
+  <script src="js/city.js"></script>
+  <script src="js/models.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
