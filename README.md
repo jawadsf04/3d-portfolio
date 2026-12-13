@@ -1,6 +1,6 @@
 # Mohammad Jawad Sfeir: Portfolio
 
-Personal portfolio of Mohammad Jawad Sfeir, junior full-stack developer in Beirut, Lebanon.
+Personal portfolio of Mohammad Jawad Sfeir, full-stack developer in Beirut, Lebanon.
 
 **[Open the live site](https://jawadsf04.github.io/3d-portfolio/)**
 
